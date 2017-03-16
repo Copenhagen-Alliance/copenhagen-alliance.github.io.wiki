@@ -1,0 +1,1 @@
+This is for discussing James Tauber's proposal to use standardized lemmas instead of Strong's numbers.
