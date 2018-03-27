@@ -7,7 +7,7 @@ Issue: Do we want 'supporters' or 'members' or both?  What do we expect of each?
 # Institutions
 
 - [ETCBC](http://etcbc.nl/) - Cody Kingham is the contact.
-- [biblicalhumanities.org](http://biblicalhumanities.org/about)
+- [biblicalhumanities.org](http://biblicalhumanities.org/about) - Jonathan Robie is the contact.
 
 # Individuals
 
